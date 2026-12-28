@@ -1398,11 +1398,6 @@
       <a name="matrixcols" val="32"/>
       <a name="matrixrows" val="32"/>
     </comp>
-    <comp lib="6" loc="(600,2490)" name="DotMatrix">
-      <a name="inputtype" val="row"/>
-      <a name="matrixcols" val="4"/>
-      <a name="matrixrows" val="4"/>
-    </comp>
     <comp lib="9" loc="(1035,1285)" name="Text">
       <a name="text" val="D"/>
     </comp>
@@ -1427,7 +1422,7 @@
     <comp lib="9" loc="(1040,865)" name="Text">
       <a name="text" val="D"/>
     </comp>
-    <comp lib="9" loc="(1045,2479)" name="Text">
+    <comp lib="9" loc="(1045,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="AX"/>
     </comp>
@@ -1459,15 +1454,15 @@
     <comp lib="9" loc="(1090,1335)" name="Text">
       <a name="text" val="B"/>
     </comp>
-    <comp lib="9" loc="(1107,2478)" name="Text">
+    <comp lib="9" loc="(1105,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="AY"/>
     </comp>
-    <comp lib="9" loc="(1170,2477)" name="Text">
+    <comp lib="9" loc="(1170,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="BX"/>
     </comp>
-    <comp lib="9" loc="(1230,2477)" name="Text">
+    <comp lib="9" loc="(1230,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="BY"/>
     </comp>
@@ -1499,7 +1494,7 @@
       <a name="font" val="SansSerif bold 24"/>
       <a name="text" val="'L' Backward"/>
     </comp>
-    <comp lib="9" loc="(1292,2473)" name="Text">
+    <comp lib="9" loc="(1290,2470)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="CX"/>
     </comp>
@@ -1527,11 +1522,11 @@
     <comp lib="9" loc="(1300,1285)" name="Text">
       <a name="text" val="C"/>
     </comp>
-    <comp lib="9" loc="(1352,2472)" name="Text">
+    <comp lib="9" loc="(1350,2470)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="CY"/>
     </comp>
-    <comp lib="9" loc="(1405,2477)" name="Text">
+    <comp lib="9" loc="(1405,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="AY"/>
     </comp>
@@ -1559,7 +1554,7 @@
     <comp lib="9" loc="(1460,910)" name="Text">
       <a name="text" val="A"/>
     </comp>
-    <comp lib="9" loc="(1467,2478)" name="Text">
+    <comp lib="9" loc="(1465,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="BX"/>
     </comp>
@@ -1591,7 +1586,7 @@
     <comp lib="9" loc="(1510,865)" name="Text">
       <a name="text" val="C"/>
     </comp>
-    <comp lib="9" loc="(1528,2475)" name="Text">
+    <comp lib="9" loc="(1525,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="BY"/>
     </comp>
@@ -1599,7 +1594,7 @@
       <a name="color" val="#ff0000"/>
       <a name="text" val="CY"/>
     </comp>
-    <comp lib="9" loc="(1649,2474)" name="Text">
+    <comp lib="9" loc="(1645,2470)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="DX"/>
     </comp>
@@ -1634,7 +1629,7 @@
     <comp lib="9" loc="(1705,1285)" name="Text">
       <a name="text" val="C"/>
     </comp>
-    <comp lib="9" loc="(1705,2477)" name="Text">
+    <comp lib="9" loc="(1705,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="AX"/>
     </comp>
@@ -1656,26 +1651,31 @@
     <comp lib="9" loc="(1715,915)" name="Text">
       <a name="text" val="B"/>
     </comp>
+    <comp lib="9" loc="(1716,2964)" name="Text">
+      <a name="color" val="#1748ff"/>
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Draw Tetris in these X/Y positions"/>
+    </comp>
     <comp lib="9" loc="(1720,700)" name="Text">
       <a name="text" val="B"/>
     </comp>
-    <comp lib="9" loc="(1774,2477)" name="Text">
+    <comp lib="9" loc="(1770,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="BX"/>
     </comp>
-    <comp lib="9" loc="(1830,2473)" name="Text">
+    <comp lib="9" loc="(1830,2470)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="CX"/>
     </comp>
-    <comp lib="9" loc="(1890,2474)" name="Text">
+    <comp lib="9" loc="(1890,2470)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="CY"/>
     </comp>
-    <comp lib="9" loc="(1953,2474)" name="Text">
+    <comp lib="9" loc="(1950,2470)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="DX"/>
     </comp>
-    <comp lib="9" loc="(2014,2475)" name="Text">
+    <comp lib="9" loc="(2010,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="DY"/>
     </comp>
@@ -1823,19 +1823,19 @@
     <comp lib="9" loc="(670,1075)" name="Text">
       <a name="text" val="C"/>
     </comp>
-    <comp lib="9" loc="(687,2474)" name="Text">
+    <comp lib="9" loc="(685,2470)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="DX"/>
     </comp>
-    <comp lib="9" loc="(754,2478)" name="Text">
+    <comp lib="9" loc="(750,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="DY"/>
     </comp>
-    <comp lib="9" loc="(789,2522)" name="Text">
+    <comp lib="9" loc="(791,2504)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="DRAW TETRIMINOS"/>
     </comp>
-    <comp lib="9" loc="(813,2479)" name="Text">
+    <comp lib="9" loc="(810,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="CX"/>
     </comp>
@@ -1857,25 +1857,25 @@
     <comp lib="9" loc="(830,1335)" name="Text">
       <a name="text" val="A"/>
     </comp>
+    <comp lib="9" loc="(830,2860)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Tetri X"/>
+    </comp>
+    <comp lib="9" loc="(830,3135)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Tetri Y"/>
+    </comp>
     <comp lib="9" loc="(830,655)" name="Text">
       <a name="text" val="D"/>
     </comp>
     <comp lib="9" loc="(830,865)" name="Text">
       <a name="text" val="D"/>
     </comp>
-    <comp lib="9" loc="(834,2860)" name="Text">
-      <a name="font" val="SansSerif bold 20"/>
-      <a name="text" val="Tetri X"/>
-    </comp>
-    <comp lib="9" loc="(834,3139)" name="Text">
-      <a name="font" val="SansSerif bold 20"/>
-      <a name="text" val="Tetri Y"/>
-    </comp>
     <comp lib="9" loc="(850,555)" name="Text">
       <a name="font" val="SansSerif bold 24"/>
       <a name="text" val="'Z' Backward"/>
     </comp>
-    <comp lib="9" loc="(872,2474)" name="Text">
+    <comp lib="9" loc="(870,2470)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="DY"/>
     </comp>
@@ -1903,11 +1903,11 @@
     <comp lib="9" loc="(880,910)" name="Text">
       <a name="text" val="B"/>
     </comp>
-    <comp lib="9" loc="(927,2479)" name="Text">
+    <comp lib="9" loc="(925,2475)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="BX"/>
     </comp>
-    <comp lib="9" loc="(991,2480)" name="Text">
+    <comp lib="9" loc="(990,2480)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="text" val="DX"/>
     </comp>
